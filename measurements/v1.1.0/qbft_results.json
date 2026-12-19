@@ -1,0 +1,42 @@
+{
+ "client": "Hyperledger Besu 25.10.0",
+ "validators": 4,
+ "blockperiodseconds": 2,
+ "host": "single host, 2 vCPU, all nodes on localhost",
+ "checkCompliance_eth_call_ms": {
+  "n": 500,
+  "mean": 7.52,
+  "median": 6.23,
+  "p95": 13.68,
+  "p99": 22.0,
+  "max": 58.72
+ },
+ "recordWeld_inclusion_ms": {
+  "n": 40,
+  "mean": 1992.4,
+  "median": 1991.5,
+  "p95": 2044.0,
+  "max": 2061.0
+ },
+ "recordWeld_gas_median": 298102,
+ "attachNDT_inclusion_ms": {
+  "n": 20,
+  "mean": 1992.0,
+  "median": 1990.4,
+  "p95": 2017.9,
+  "max": 2027.3
+ },
+ "attachNDT_gas_median": 142602,
+ "throughput_burst": {
+  "submitted": 600,
+  "succeeded": 600,
+  "submit_seconds": 9.9,
+  "wall_seconds_to_last_receipt": 14.1,
+  "blocks_with_tx": 7,
+  "max_tx_per_block": 99,
+  "mean_tx_per_nonempty_block": 85.7,
+  "tx_per_s_wall": 42.4,
+  "tx_per_s_block_time": 42.9,
+  "block_gas_limit": 30000000
+ }
+}

@@ -1,0 +1,7 @@
+CONFIRMED D1 recordWeld stores caller flag: parameters fail checkCompliance but passport.compliant is TRUE
+CONFIRMED D2 ComplianceDenied reason is always PREHEAT_BELOW_MIN (interpass was the real cause)
+CONFIRMED D3 recordWeld is gated by the registrar role, not by a gateway identity
+CONFIRMED D4 registerWelder rejects a three-year expiry (2-year cap)
+CONFIRMED D5 thresholds are global (no WPS parameter in checkCompliance); no confirmation or scope function
+CONFIRMED D6 calibration is a Boolean flag: still accepted ten years after it was set
+CONFIRMED L1 owner-controlled addresses alone change a threshold through the 3-signature quorum

@@ -1,10 +1,8 @@
 {
   "title": "Adaptive Trust Chain (ATC): executable specification and reference smart contract",
   "upload_type": "software",
-  "version": "1.1.0",
   "license": "MIT",
   "access_right": "open",
-  "description": "<p>Companion code for Ashraf, S. R. B., Rahman, H., Noche, B., and Gürpinar, T. <i>Adaptive Trust Chain: a permissioned blockchain framework for enforcing weld-parameter compliance at the controller level in green hydrogen infrastructure</i>. Frontiers in Blockchain (under review).</p><p>Contents: the WeldComplianceASC Solidity 0.8.20 contract (Algorithm 1) with Hardhat tests; the IEC 61131-3 Structured Text specification of the ASI-PLC compliance-bit logic (Algorithm 2); the Monte Carlo check of the interlock (n = 200, seed 2025); the mixed-population Weibull, Paris–Erdogan and workforce DTMC scenario models; a script that recomputes every reported value; scripts that regenerate Figures 3–5 and Supplementary Figures S1–S2; a Streamlit app and a browser demonstrator.</p><p>Research prototype: not deployed, not audited, and not a safety function. All quantitative inputs are scenario assumptions.</p>",
   "creators": [
     {
       "name": "Ashraf, Sk. Riad Bin",
@@ -35,15 +33,29 @@
     "production-permissive interlock",
     "Weibull reliability"
   ],
+  "version": "2.0.0",
+  "description": "<p>Reference archive (release 2.0.0) for Ashraf, S. R. B., Rahman, H., Noche, B., and Gürpinar, T. <i>Blockchain in cyber-physical production: a smart-contract framework for weld certification and digital product passports in green hydrogen infrastructure</i>. Frontiers in Blockchain.</p><p>Contents: source and tests of WeldComplianceASC contracts v1.0.0, v1.1.0, and v1.2.0 (property-based, differential, and scenario tests; injected-defect runs; Slither results); the exhaustive state-space check of the ASI-PLC interlock logic (three versions); gas (local EVM) and QBFT (Hyperledger Besu) measurement scripts and raw results for contracts v1.1.0 and v1.2.0; the relative-risk script of Table 6; VERSIONS.md, which maps every contract version and archive release to its DOI.</p><p>Contract versions are written with a v (v1.2.0); archive releases without (2.0.0). Research prototype: not deployed, not audited, and not a safety function.</p>",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/smshashr/Adaptive-Trust-Chain-ATC",
+      "identifier": "https://github.com/smshashr/Adaptive-Trust-Chain-ATC/tree/archive-2.0.0",
       "relation": "isSupplementTo",
       "resource_type": "software"
     },
     {
-      "identifier": "10.5281/zenodo.23322427",
+      "identifier": "10.5281/zenodo.24862026",
       "relation": "isNewVersionOf",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23325469",
+      "relation": "continues",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23107641",
+      "relation": "continues",
       "scheme": "doi",
       "resource_type": "software"
     }

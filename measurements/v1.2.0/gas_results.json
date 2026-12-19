@@ -1,0 +1,23 @@
+{
+ "deploy": 3293093,
+ "bytecode_bytes": 14939,
+ "registerWelder": 70768,
+ "confirmWelder": 33319,
+ "setScope": 49163,
+ "setCalibration": 48253,
+ "recordWeld_pass1_compliant": 483204,
+ "recordWeld_pass2_compliant": 446173,
+ "recordWeld_pass1_noncompliant": 485448,
+ "attachNDT": 142596,
+ "proposeThresholds": 250719,
+ "signProposal_2nd": 54028,
+ "signProposal_3rd_executes_thresholds": 193851,
+ "proposeRoleChange": 142799,
+ "signProposal_2nd_role": 54028,
+ "signProposal_3rd_executes_role": 92696,
+ "requestFallback": 124079,
+ "authorizeFallback": 50082,
+ "recordFallbackPass": 489885,
+ "checkCompliance_estimate": 52330,
+ "_note": "contract v1.2.0, solc 0.8.20 --optimize (200 runs), py-evm via eth-tester; medians where repeated"
+}

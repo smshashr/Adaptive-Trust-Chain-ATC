@@ -1,0 +1,234 @@
+{
+ "passed": 57,
+ "total": 57,
+ "checks": [
+  [
+   "T1 checkCompliance equals the reference model (day 10: all valid)",
+   true
+  ],
+  [
+   "T1 checkCompliance equals the reference model (day 150: B expired)",
+   true
+  ],
+  [
+   "T1 checkCompliance equals the reference model (day 200: A confirmation lapsed)",
+   true
+  ],
+  [
+   "T1b boundary table: each threshold alone flips the result with the right reason code",
+   true
+  ],
+  [
+   "T1c calibration expiry: compliant before, CALIBRATION_EXPIRED after",
+   true
+  ],
+  [
+   "T1d setCalibration rejects a past expiry",
+   true
+  ],
+  [
+   "T2 recordWeld: outcome, reason, permit hash and nonce match the specification; caller cannot supply the outcome",
+   true
+  ],
+  [
+   "T3a three passes of one joint are stored as three records with their own start temperatures",
+   true
+  ],
+  [
+   "T3b pass numbers must be consecutive",
+   true
+  ],
+  [
+   "T3c a joint cannot change WPS between passes",
+   true
+  ],
+  [
+   "T3d a new joint must start at pass 1",
+   true
+  ],
+  [
+   "T3e a permit hash can be used for one record only",
+   true
+  ],
+  [
+   "T3f a record without a permit hash is rejected",
+   true
+  ],
+  [
+   "T4a recordWeld only by a gateway",
+   true
+  ],
+  [
+   "T4b credential functions only by a registrar",
+   true
+  ],
+  [
+   "T4c attachNDT only by a certifier",
+   true
+  ],
+  [
+   "T4d proposals only by council members",
+   true
+  ],
+  [
+   "T4e the contract has no owner key and no unilateral role functions",
+   true
+  ],
+  [
+   "T5a joint with three compliant passes and a passing NDT is finalized",
+   true
+  ],
+  [
+   "T5b NDT can be attached once",
+   true
+  ],
+  [
+   "T5c no pass can be added after the joint is inspected",
+   true
+  ],
+  [
+   "T5d one non-compliant pass prevents finalization even with a passing NDT",
+   true
+  ],
+  [
+   "T5e a failed NDT prevents finalization",
+   true
+  ],
+  [
+   "T5f a repair must reference an existing joint",
+   true
+  ],
+  [
+   "T5g a repair joint referencing the failed joint is accepted",
+   true
+  ],
+  [
+   "T6a two signatures do not change the thresholds",
+   true
+  ],
+  [
+   "T6b a member cannot sign twice",
+   true
+  ],
+  [
+   "T6c the third signature executes the change and adds a threshold version",
+   true
+  ],
+  [
+   "T6d an executed proposal cannot be signed again",
+   true
+  ],
+  [
+   "T7a a council member is added only through the quorum",
+   true
+  ],
+  [
+   "T7b a council member is removed through the quorum",
+   true
+  ],
+  [
+   "T7c the council cannot shrink below the quorum",
+   true
+  ],
+  [
+   "T7d a gateway is granted only through the quorum",
+   true
+  ],
+  [
+   "T7e a revoked gateway cannot record",
+   true
+  ],
+  [
+   "T7f deployment with fewer than three council members is rejected",
+   true
+  ],
+  [
+   "T8a confirmation lapsing between permit and record: evaluated at issue time (compliant)",
+   true
+  ],
+  [
+   "T8b the same pass with a permit issued after the lapse is non-compliant",
+   true
+  ],
+  [
+   "T8c calibration revoked after the permit: record compliant at issue time",
+   true
+  ],
+  [
+   "T8d permit issued after the revocation: CALIBRATION_EXPIRED",
+   true
+  ],
+  [
+   "T8e threshold raised after the permit: evaluated against the thresholds in force at issue time",
+   true
+  ],
+  [
+   "T8f scope withdrawn after the permit: compliant at issue time",
+   true
+  ],
+  [
+   "T8g two changes of one object after the permit: STATE_UNRESOLVED, stored as non-compliant",
+   true
+  ],
+  [
+   "T8h a record later than the 12 h window is kept as OUTSIDE_RECORD_WINDOW, never compliant",
+   true
+  ],
+  [
+   "T8i a permit dated more than 60 s ahead of block time is OUTSIDE_RECORD_WINDOW",
+   true
+  ],
+  [
+   "T9 60 random state histories: recorded outcome equals the full-history reference model",
+   true
+  ],
+  [
+   "T10a an unauthorized fallback window cannot be used",
+   true
+  ],
+  [
+   "T10b the gateway cannot authorize a fallback",
+   true
+  ],
+  [
+   "T10c the requesting coordinator cannot also authorize, even holding the certifier role",
+   true
+  ],
+  [
+   "T10d a fallback pass is recorded by the coordinator, evaluated, and marked not ledger-verified",
+   true
+  ],
+  [
+   "T10e the gateway cannot write fallback passes",
+   true
+  ],
+  [
+   "T10f a fallback pass at another station is rejected",
+   true
+  ],
+  [
+   "T10g a fallback pass outside the window is rejected",
+   true
+  ],
+  [
+   "T10h a fallback window longer than 24 h is rejected",
+   true
+  ],
+  [
+   "T10i joint counts its fallback passes",
+   true
+  ],
+  [
+   "T11a three-year revalidation route accepted",
+   true
+  ],
+  [
+   "T11b validity beyond three years plus 30 days rejected",
+   true
+  ],
+  [
+   "T11c confirmation of an unregistered welder rejected",
+   true
+  ]
+ ]
+}

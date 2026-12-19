@@ -1,0 +1,32 @@
+{
+ "optimized": {
+  "deploy": 2121004,
+  "bytecode_bytes": 8921,
+  "registerWelder": 70529,
+  "confirmWelder": 33142,
+  "setScope": 48941,
+  "setCalibration": 47980,
+  "recordWeld_compliant": 298102,
+  "recordWeld_noncompliant": 273954,
+  "attachNDT": 142602,
+  "proposeThresholds": 228807,
+  "signProposal_2nd": 54042,
+  "signProposal_3rd(exec)": 91418,
+  "checkCompliance_estimate": 52330
+ },
+ "unoptimized": {
+  "deploy": 3945731,
+  "bytecode_bytes": 17901,
+  "registerWelder": 71259,
+  "confirmWelder": 33650,
+  "setScope": 49569,
+  "setCalibration": 48480,
+  "recordWeld_compliant": 300735,
+  "recordWeld_noncompliant": 276580,
+  "attachNDT": 144098,
+  "proposeThresholds": 231525,
+  "signProposal_2nd": 54594,
+  "signProposal_3rd(exec)": 92459,
+  "checkCompliance_estimate": 52330
+ }
+}

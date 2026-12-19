@@ -1,0 +1,36 @@
+PASS T1 differential vs reference model (day 10: all credentials valid)
+PASS T1 differential vs reference model (day 150: B expired, A confirmed)
+PASS T1 differential vs reference model (day 200: A confirmation lapsed)
+PASS T1b deterministic boundary table: each threshold alone flips the result with the right reason code
+PASS T1c calibration expiry: compliant before, CALIBRATION_EXPIRED after the expiry date
+PASS T1d setCalibration rejects a past expiry
+PASS T2 recordWeld re-evaluates compliance; stored flag and reason match the specification
+PASS T3 weldIDs unique and per-equipment sequence strictly increments over 25 records
+PASS T4a recordWeld reverts for owner, registrar, certifier and outsider (gateway-only)
+PASS T4b attachNDT reverts for non-certifier
+PASS T4c attachNDT reverts for unknown weld
+PASS T4d attachNDT reverts for zero hash
+PASS T4e second attachNDT reverts (one-time write)
+PASS T5a isFinalized is true only for compliant weld with a passing NDT result
+PASS T5b repair record links to its parent weld
+PASS T5c recordWeld reverts for a non-existent parent
+PASS T6a unknown WPS before quorum
+PASS T6b still undefined after two signatures
+PASS T6c same signer cannot sign twice
+PASS T6d non-council cannot sign or propose
+PASS T6e unknown proposal ID reverts
+PASS T6f third distinct signature executes and sets the WPS thresholds
+PASS T6g executed proposal cannot be signed again
+PASS T6h update of WPS-2 does not change WPS-1
+PASS T7a registerWelder accepts 3 years + 30 days
+PASS T7b registerWelder rejects beyond 3 years + 30 days
+PASS T7c registerWelder rejects a past expiry
+PASS T7d confirmWelder rejects an unregistered welder
+PASS T7e confirmWelder rejected for an expired credential (welder B)
+PASS T7f non-registrar cannot register, confirm, set scope or calibration
+PASS T8a pending owner cannot act before accepting
+PASS T8b only the pending owner can accept
+PASS T8c ownership transferred
+
+33/33 checks passed
+EXIT 0

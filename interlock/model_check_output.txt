@@ -1,0 +1,23 @@
+
+=== V0 as first published ===
+reachable states (HardLock, SoftLock): [(0, 0), (0, 1), (1, 0), (1, 1)]
+transitions checked: 12288
+invariant violations: none
+
+=== V1 first revision (Steps 3b, 3c) ===
+reachable states (HardLock, SoftLock): [(0, 0), (0, 1), (1, 0), (1, 1)]
+transitions checked: 12288
+invariant violations: none
+
+=== V2 second revision (Step 4 split, reuse bound) ===
+reachable states (HardLock, SoftLock): [(0, 0), (0, 1), (1, 0), (1, 1)]
+transitions checked: 12288
+invariant violations: none
+
+=== Findings ===
+F1 stale but validly signed payload accepted:   V0 True | V1 False
+F2 one bad-HMAC packet from a clean state latches a Hard Lock: True
+F3 from a Hard Lock with the council key unavailable, the bit can become TRUE again: False
+F4 payload bound to another station/welder/WPS accepted: V0 True | V1 False
+F5 authentic unchanged payload read twice latches a Hard Lock: V0 True | V1 True | V2 False
+   V2: unchanged payload within its reuse bound permits: True | past the bound permits: False | locks: False

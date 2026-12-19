@@ -1,0 +1,58 @@
+PASS T1 checkCompliance equals the reference model (day 10: all valid)
+PASS T1 checkCompliance equals the reference model (day 150: B expired)
+PASS T1 checkCompliance equals the reference model (day 200: A confirmation lapsed)
+PASS T1b boundary table: each threshold alone flips the result with the right reason code
+PASS T1c calibration expiry: compliant before, CALIBRATION_EXPIRED after
+PASS T1d setCalibration rejects a past expiry
+PASS T2 recordWeld: outcome, reason, permit hash and nonce match the specification; caller cannot supply the outcome
+PASS T3a three passes of one joint are stored as three records with their own start temperatures
+PASS T3b pass numbers must be consecutive
+PASS T3c a joint cannot change WPS between passes
+PASS T3d a new joint must start at pass 1
+PASS T3e a permit hash can be used for one record only
+PASS T3f a record without a permit hash is rejected
+PASS T4a recordWeld only by a gateway
+PASS T4b credential functions only by a registrar
+PASS T4c attachNDT only by a certifier
+PASS T4d proposals only by council members
+PASS T4e the contract has no owner key and no unilateral role functions
+PASS T5a joint with three compliant passes and a passing NDT is finalized
+PASS T5b NDT can be attached once
+PASS T5c no pass can be added after the joint is inspected
+PASS T5d one non-compliant pass prevents finalization even with a passing NDT
+PASS T5e a failed NDT prevents finalization
+PASS T5f a repair must reference an existing joint
+PASS T5g a repair joint referencing the failed joint is accepted
+PASS T6a two signatures do not change the thresholds
+PASS T6b a member cannot sign twice
+PASS T6c the third signature executes the change and adds a threshold version
+PASS T6d an executed proposal cannot be signed again
+PASS T7a a council member is added only through the quorum
+PASS T7b a council member is removed through the quorum
+PASS T7c the council cannot shrink below the quorum
+PASS T7d a gateway is granted only through the quorum
+PASS T7e a revoked gateway cannot record
+PASS T7f deployment with fewer than three council members is rejected
+PASS T8a confirmation lapsing between permit and record: evaluated at issue time (compliant)
+PASS T8b the same pass with a permit issued after the lapse is non-compliant
+PASS T8c calibration revoked after the permit: record compliant at issue time
+PASS T8d permit issued after the revocation: CALIBRATION_EXPIRED
+PASS T8e threshold raised after the permit: evaluated against the thresholds in force at issue time
+PASS T8f scope withdrawn after the permit: compliant at issue time
+PASS T8g two changes of one object after the permit: STATE_UNRESOLVED, stored as non-compliant
+PASS T8h a record later than the 12 h window is kept as OUTSIDE_RECORD_WINDOW, never compliant
+PASS T8i a permit dated more than 60 s ahead of block time is OUTSIDE_RECORD_WINDOW
+PASS T9 60 random state histories: recorded outcome equals the full-history reference model
+PASS T10a an unauthorized fallback window cannot be used
+PASS T10b the gateway cannot authorize a fallback
+PASS T10c the requesting coordinator cannot also authorize, even holding the certifier role
+PASS T10d a fallback pass is recorded by the coordinator, evaluated, and marked not ledger-verified
+PASS T10e the gateway cannot write fallback passes
+PASS T10f a fallback pass at another station is rejected
+PASS T10g a fallback pass outside the window is rejected
+PASS T10h a fallback window longer than 24 h is rejected
+PASS T10i joint counts its fallback passes
+PASS T11a three-year revalidation route accepted
+PASS T11b validity beyond three years plus 30 days rejected
+PASS T11c confirmation of an unregistered welder rejected
+57/57 checks passed

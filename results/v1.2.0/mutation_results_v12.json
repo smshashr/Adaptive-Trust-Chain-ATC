@@ -1,0 +1,82 @@
+[
+ [
+  "M1 preheat < becomes <=",
+  "killed",
+  "T1 checkCompliance (day 10: all valid) :: ([False, b'PREHEAT_BELOW_MIN"
+ ],
+ [
+  "M2 interpass > becomes >=",
+  "killed",
+  "T1 checkCompliance (day 10: all valid) :: ([False, b'INTERPASS_ABOVE_M"
+ ],
+ [
+  "M3 humidity check removed",
+  "killed",
+  "T1 checkCompliance (day 150: B expired) :: ([True, b'COMPLIANT\\x00\\x00"
+ ],
+ [
+  "M4 recordWeld evaluates at block time",
+  "killed",
+  "T8a confirmation lapsing between permit and record: evaluated at issue"
+ ],
+ [
+  "M5 permit reuse check removed",
+  "killed",
+  "T3e a permit hash can be used for one record only"
+ ],
+ [
+  "M6 fallback second-party check removed",
+  "killed",
+  "T10c the requesting coordinator cannot also authorize, even holding th"
+ ],
+ [
+  "M7 quorum lowered to two",
+  "killed",
+  "T6a two signatures do not change the thresholds"
+ ],
+ [
+  "M8 council-size floor removed",
+  "killed",
+  "T7c the council cannot shrink below the quorum"
+ ],
+ [
+  "M9 credential history ignored",
+  "killed",
+  "T9 60 random state histories: recorded outcome equals the full-history"
+ ],
+ [
+  "M10 scope history ignored",
+  "killed",
+  "T8f scope withdrawn after the permit: compliant at issue time"
+ ],
+ [
+  "M11 pass order not enforced",
+  "killed",
+  "T3b pass numbers must be consecutive"
+ ],
+ [
+  "M12 finalization ignores non-compliant passes",
+  "killed",
+  "T5d one non-compliant pass prevents finalization even with a passing N"
+ ],
+ [
+  "M13 confirmation checked at block time",
+  "killed",
+  "T8a confirmation lapsing between permit and record: evaluated at issue"
+ ],
+ [
+  "M14 fallback passes marked as verified",
+  "killed",
+  "T10d a fallback pass is recorded by the coordinator, evaluated, and ma"
+ ],
+ [
+  "M15 record window not enforced",
+  "killed",
+  "T8h a record later than the 12 h window is kept as OUTSIDE_RECORD_WIND"
+ ],
+ [
+  "M16 calibration history ignored",
+  "killed",
+  "T8c calibration revoked after the permit: record compliant at issue ti"
+ ]
+]

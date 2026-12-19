@@ -1,0 +1,42 @@
+[
+ [
+  "M1 preheat < becomes <=",
+  "killed",
+  "T1 differential vs reference model (day 10: all credentials valid) :: "
+ ],
+ [
+  "M2 interpass > becomes >=",
+  "killed",
+  "T1 differential vs reference model (day 150: B expired, A confirmed) :"
+ ],
+ [
+  "M3 scope check removed",
+  "killed",
+  "T1 differential vs reference model (day 10: all credentials valid) :: "
+ ],
+ [
+  "M4 humidity check removed",
+  "killed",
+  "T1 differential vs reference model (day 10: all credentials valid) :: "
+ ],
+ [
+  "M5 recordWeld opened to any caller",
+  "killed",
+  "T4a recordWeld reverts for owner, registrar, certifier and outsider (g"
+ ],
+ [
+  "M6 NDT re-attachment allowed",
+  "killed",
+  "T4e second attachNDT reverts (one-time write)"
+ ],
+ [
+  "M7 quorum lowered to two",
+  "killed",
+  "T6b still undefined after two signatures"
+ ],
+ [
+  "M8 confirmation check removed",
+  "killed",
+  "T1 differential vs reference model (day 200: A confirmation lapsed) ::"
+ ]
+]
